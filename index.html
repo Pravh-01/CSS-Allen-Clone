@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="nav_whole">
+        <div class="nav">
+            <div class="nav_left">
+                <div class="logo">
+                    <svg width="91" height="26" viewBox="0 0 91 26" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        alt="Allen logo" data-testid="onboardingAllenLogo" class="w-23 h-7">
+                        <path
+                            d="M22.2309 23.7954H13.9211L12.626 20.1214H9.60432L8.30916 23.7954H0L11.1154 0L22.2309 23.7954ZM12.2753 14.7801C12.2753 14.4604 12.1583 14.1776 11.9247 13.9328C11.6905 13.6875 11.4206 13.5648 11.1154 13.5648C10.8096 13.5648 10.5397 13.6875 10.3061 13.9328C10.072 14.1776 9.95491 14.4604 9.95491 14.7801C9.95491 15.1004 10.072 15.3833 10.3061 15.628C10.5397 15.8734 10.8096 15.9955 11.1154 15.9955C11.4206 15.9955 11.6905 15.8734 11.9247 15.628C12.1583 15.3832 12.2753 15.1004 12.2753 14.7801ZM37.4199 16.5611L35.8013 23.7953H22.9594V2.3176H31.0526V16.5611H37.4199ZM53.6068 16.5611L51.9882 23.7953H39.1464V2.3176H47.2401V16.5611H53.6068ZM71.1435 16.5611L69.309 23.7953H55.3339V2.3176H69.309L71.1435 9.55235H63.4276C63.1037 9.55235 62.9599 9.86904 62.9957 10.1706C63.0321 10.4341 63.1753 10.7061 63.4276 10.7061H68.0139V15.4073H63.4276C63.1401 15.4073 62.9957 15.6995 62.9957 15.9824C62.9957 16.2652 63.1401 16.5611 63.4276 16.5611L71.1435 16.5611ZM90.9999 26L81.5036 18.1434V23.7953H73.3559V1.01768L82.9068 7.96961V2.31767H91L90.9999 26Z"
+                            fill="#005BAA"></path>
+                    </svg>
+                </div>
+                <div class="nav_links">
+                    <p class="nav_li">Courses</p>
+                    <p class="nav_li">Test Series</p>
+                    <p class="nav_li">Classroom</p>
+                    <p class="nav_li">Results</p>
+                    <p class="nav_li">Study Materials</p>
+                    <div class="sc_new">
+                        <p class="nav_li">Scholarships</p>
+                        <div class="new">
+                            <p>NEW</p>
+                        </div>
+                    </div>
+                    <p class="nav_li">ALLEN E-Store</p>
+                    <p class="nav_li">More</p>
+                </div>
+            </div>
+            <div class="nav_right">
+                <div class="call">
+                    <svg fill="none" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M14.2432 11.3726C14.1731 11.2026 14.0528 11.0625 13.8725 10.9425L11.6587 9.37209C11.4884 9.26207 11.3381 9.17204 11.1878 9.11203C11.0376 9.05201 10.9073 9.02201 10.7771 9.02201C10.6068 9.02201 10.4565 9.07202 10.3063 9.16204C10.156 9.24206 9.99574 9.37209 9.82544 9.53213L9.31455 10.0323C9.24443 10.1023 9.15427 10.1423 9.04408 10.1423C8.98397 10.1423 8.93388 10.1423 8.87378 10.1123C8.82369 10.0923 8.78362 10.0723 8.75357 10.0623C8.65339 10.0123 8.52317 9.92223 8.40295 9.83221C7.87203 9.43211 6.90033 8.50188 6.53969 8.15179C6.30929 7.90173 6.06887 7.65166 5.8585 7.4116C5.56799 7.06152 5.35763 6.78145 5.23742 6.56139C5.2274 6.52138 5.20736 6.48137 5.18733 6.43136C5.17731 6.38135 5.16729 6.33133 5.16729 6.28132C5.16729 6.17129 5.19735 6.09127 5.27749 6.01125L5.78838 5.48112C5.94866 5.32108 6.07889 5.16104 6.15903 5.011C6.24919 4.86097 6.29927 4.70093 6.29927 4.54089C6.29927 4.41085 6.26922 4.27082 6.20912 4.13078C6.14901 3.98075 6.05885 3.83071 5.93864 3.66067L4.39594 1.49012C4.27573 1.32008 4.12547 1.20005 3.94515 1.12003C3.77486 1.04001 3.59454 1 3.40421 1C2.91335 1 2.44252 1.21005 2.01177 1.63016C1.66116 1.96024 1.4007 2.34034 1.24042 2.74044C1.08014 3.14054 1 3.57064 1 4.03076C1 4.72093 1.16028 5.45111 1.47082 6.2113C1.79138 6.96149 2.23216 7.72168 2.78312 8.48187C3.07363 8.87197 3.37415 9.26207 3.70473 9.63216C4.35587 10.4624 5.37766 11.3526 6.07889 11.9227C6.15903 11.9927 6.23917 12.0528 6.32933 12.1128C6.63987 12.3528 6.85024 12.5129 6.85024 12.5129C7.61157 13.063 8.38292 13.5031 9.14425 13.8332C9.9156 14.1633 10.6369 14.3233 11.3181 14.3233C11.7789 14.3233 12.2096 14.2333 12.6003 14.0733C12.6003 14.0733 12.6103 14.0733 12.6203 14.0733C13.0311 13.9032 13.3917 13.6432 13.7122 13.2831C13.9026 13.073 14.0528 12.843 14.163 12.6029C14.1931 12.5529 14.2131 12.4929 14.2332 12.4429C14.3033 12.2528 14.3333 12.0628 14.3333 11.8727C14.3333 11.6827 14.2933 11.5226 14.2231 11.3526L14.2432 11.3726Z"
+                            fill="white"></path>
+                    </svg>
+                </div>
+                <div class="Login">Login</div>
+            </div>
+        </div>
+        <div class="hurry">
+            <div class="time_h">
+                <img src="./images/clock.png" class="clock" alt="ticking clock image">
+                <p>HURRY!</p>
+                <img src="./images/stars.png" class="stars" alt="charming star emoji">
+            </div>
+            <div class="phase">
+                <p>New phase of Self-Study Courses & Test Series begins 10 Aug</p>
+                <img src="./images/right.png" alt="right arrow leading to the link" class="link_go">
+            </div>
+
+
+        </div>
+    </div>
+    <div class="hero">
+        <img src="./images/hero_img.png" class="hero_img" alt="hero section main image">
+        <div class="circles">
+            <div class="c1"></div>
+            <div class="c2"></div>
+            <div class="c3"></div>
+            <div class="c4"></div>
+            <div class="c5"></div>
+        </div>
+    </div>
+    <div class="choices">
+        <h2>Pick the right course for you</h2>
+
+        <div class="options">
+            <div class="choose NEET">
+                <div class="bg_too NEET_img">
+                    <h3>NEET Courses</h3>
+                    <div class="view">
+                        <p>View Courses</p>
+                        <svg fill="none" height="24" viewBox="0 0 20 20" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="#0266DA" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.5"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="choose JEE">
+                <div class="bg_too JEE_img">
+                    <h3>JEE Courses</h3>
+                    <div class="view">
+                        <p>View Courses</p>
+                        <svg fill="none" height="24" viewBox="0 0 20 20" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="#0266DA" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.5"></path>
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="choose class10">
+                <div class="bg_too class10_img">
+                    <h3>Courses for class 6-10</h3>
+                    <div class="view">
+                        <p>View Courses</p>
+                        <svg fill="none" height="24" viewBox="0 0 20 20" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="#0266DA" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.5"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="trending">
+        <div class="select">
+            <h2>Trending Courses</h2>
+            <ul>
+                <li class="selected">NEET</li>
+                <li>JEE</li>
+                <li>Class 6-10</li>
+            </ul>
+        </div>
+        <div class="hr">
+            <p></p>
+        </div>
+        <div class="two">
+            <div class="inner">
+                <div class="live lr">
+                    <div class="live_best">
+                        <div class="live_logo">
+                            <svg fill="none" height="16" viewBox="0 0 16 16" width="16"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.375 13.613H4.009c-2.183 0-2.909-1.4-2.909-2.806V5.193c0-2.106.726-2.806 2.909-2.806h4.366c2.183 0 2.909.7 2.909 2.806v5.614c0 2.106-.733 2.806-2.909 2.806z"
+                                    stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"></path>
+                                <path
+                                    d="M13.137 11.4l-1.854-1.3V5.893l1.854-1.3c.906-.633 1.653-.246 1.653.867v5.08c0 1.113-.747 1.5-1.653.86zM7.79 7.333a1 1 0 100-2 1 1 0 000 2z"
+                                    stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                            <p>LIVE</p>
+                        </div>
+                        <div class="best_logo">
+                            <p>BESTSELLER</p>
+                            <div class="fold"></div>
+                        </div>
+                    </div>
+                    <h3>Leader Online Course</h3>
+                    <p>Focuses on basic + advanced concepts</p>
+
+                    <ul>
+                        <li>
+
+                            <div class="tick_svg">
+                                <svg fill="none" height="22" viewBox="0 0 16 16" width="16"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <mask height="22" id="mask0_7026_59778" maskUnits="userSpaceOnUse" width="16" x="0"
+                                        y="0" style="mask-type: alpha;">
+                                        <path d="M0 0H16V16H0z" fill="#D9D9D9"></path>
+                                    </mask>
+                                    <g mask="url(#mask0_7026_59778)">
+                                        <path
+                                            d="M6.483 9.85l4.984-4.983a.584.584 0 01.85 0 .585.585 0 01.006.846l-5.406 5.42a.584.584 0 01-.85 0L3.683 8.75a.583.583 0 010-.85.586.586 0 01.85 0l1.95 1.95z"
+                                            fill="#494A4A"></path>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>Interactive LIVE classes with personalised attention</p>
+                        </li>
+                        <li>
+                            <div class="tick_svg">
+                                <svg fill="none" height="22" viewBox="0 0 16 16" width="16"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <mask height="22" id="mask0_7026_59778" maskUnits="userSpaceOnUse" width="16" x="0"
+                                        y="0" style="mask-type: alpha;">
+                                        <path d="M0 0H16V16H0z" fill="#D9D9D9"></path>
+                                    </mask>
+                                    <g mask="url(#mask0_7026_59778)">
+                                        <path
+                                            d="M6.483 9.85l4.984-4.983a.584.584 0 01.85 0 .585.585 0 01.006.846l-5.406 5.42a.584.584 0 01-.85 0L3.683 8.75a.583.583 0 010-.85.586.586 0 01.85 0l1.95 1.95z"
+                                            fill="#494A4A"></path>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>360° learning with faculty: Mentorship, doubts, revision & more</p>
+                        </li>
+                        <li>
+                            <div class="tick_svg">
+                                <svg fill="none" height="22" viewBox="0 0 16 16" width="16"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <mask height="22" id="mask0_7026_59778" maskUnits="userSpaceOnUse" width="16" x="0"
+                                        y="0" style="mask-type: alpha;">
+                                        <path d="M0 0H16V16H0z" fill="#D9D9D9"></path>
+                                    </mask>
+                                    <g mask="url(#mask0_7026_59778)">
+                                        <path
+                                            d="M6.483 9.85l4.984-4.983a.584.584 0 01.85 0 .585.585 0 01.006.846l-5.406 5.42a.584.584 0 01-.85 0L3.683 8.75a.583.583 0 010-.85.586.586 0 01.85 0l1.95 1.95z"
+                                            fill="#494A4A"></path>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>ALLEN App Advantage + Tests with national benchmarking</p>
+                        </li>
+                    </ul>
+
+                    <div class="live_price">
+                        <div class="prev_price">₹1,05,020</div>
+                        <div class="price_know">
+                            <div class="price_now">
+                                <p>₹80,100 </p>
+                                <p class="tax">&nbsp; + Tax applicable</p>
+                            </div>
+
+                            <div class="know_more">
+                                <p>Know More</p>
+                                <svg fill="none" height="24" viewBox="0 0 20 20" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M7.5 15L12.5 10L7.5 5" stroke="#0266DA" stroke-linecap="round"
+                                        stroke-linejoin="round" stroke-width="1.5"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rec lr">
+                    <div class="rec_logo">
+                        <svg fill="none" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M14.867 5.733V8.4c0 2.333-1.2 3.333-3 3.333h-6c-1.8 0-3-1-3-3.333V5.733c0-1.766.69-2.766 1.8-3.146.36-.127.762-.187 1.2-.187h6c.438 0 .84.06 1.2.187 1.11.38 1.8 1.38 1.8 3.146z"
+                                stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+                            </path>
+                            <path
+                                d="M6.867 7.075v-.84c0-1.038.783-1.467 1.74-.947l.771.416.77.417c.958.52.958 1.37 0 1.89l-.77.417-.77.417c-.958.52-1.741.096-1.741-.948v-.822z"
+                                stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+                            </path>
+                            <path
+                                d="M2.867 5.067v0c-.92 0-1.667.746-1.667 1.666v3.482a3.333 3.333 0 003.334 3.333h6.518a1.815 1.815 0 001.815-1.815v0"
+                                stroke="#FFFFFF" stroke-linecap="round"></path>
+                        </svg>
+
+                        <p>RECORDED</p>
+                    </div>
+                    <h3>Leader Self-Study Plus</h3>
+                    <p>Video Lectures + Test Series</p>
+
+                    <ul>
+                        <li>
+                            <div class="tick_svg">
+                                <svg fill="none" height="22" viewBox="0 0 16 16" width="16"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <mask height="22" id="mask0_7026_59778" maskUnits="userSpaceOnUse" width="16" x="0"
+                                        y="0" style="mask-type: alpha;">
+                                        <path d="M0 0H16V16H0z" fill="#D9D9D9"></path>
+                                    </mask>
+                                    <g mask="url(#mask0_7026_59778)">
+                                        <path
+                                            d="M6.483 9.85l4.984-4.983a.584.584 0 01.85 0 .585.585 0 01.006.846l-5.406 5.42a.584.584 0 01-.85 0L3.683 8.75a.583.583 0 010-.85.586.586 0 01.85 0l1.95 1.95z"
+                                            fill="#494A4A"></path>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>Latest recordings covering full syllabus</p>
+                        </li>
+                        <li>
+                            <div class="tick_svg">
+                                <svg fill="none" height="22" viewBox="0 0 16 16" width="16"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <mask height="22" id="mask0_7026_59778" maskUnits="userSpaceOnUse" width="16" x="0"
+                                        y="0" style="mask-type: alpha;">
+                                        <path d="M0 0H16V16H0z" fill="#D9D9D9"></path>
+                                    </mask>
+                                    <g mask="url(#mask0_7026_59778)">
+                                        <path
+                                            d="M6.483 9.85l4.984-4.983a.584.584 0 01.85 0 .585.585 0 01.006.846l-5.406 5.42a.584.584 0 01-.85 0L3.683 8.75a.583.583 0 010-.85.586.586 0 01.85 0l1.95 1.95z"
+                                            fill="#494A4A"></path>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>Digital study material incl. books, RACEs & more</p>
+                        </li>
+                        <li>
+                            <div class="tick_svg">
+                                <svg fill="none" height="22" viewBox="0 0 16 16" width="16"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <mask height="22" id="mask0_7026_59778" maskUnits="userSpaceOnUse" width="16" x="0"
+                                        y="0" style="mask-type: alpha;">
+                                        <path d="M0 0H16V16H0z" fill="#D9D9D9"></path>
+                                    </mask>
+                                    <g mask="url(#mask0_7026_59778)">
+                                        <path
+                                            d="M6.483 9.85l4.984-4.983a.584.584 0 01.85 0 .585.585 0 01.006.846l-5.406 5.42a.584.584 0 01-.85 0L3.683 8.75a.583.583 0 010-.85.586.586 0 01.85 0l1.95 1.95z"
+                                            fill="#494A4A"></path>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>24 (part + full) syllabus tests</p>
+                        </li>
+                    </ul>
+
+                    <div class="price_rec">
+                        <div class="price_know">
+                            <div class="price_now">
+                                <p>₹9,000 </p>
+                                <p class="tax">&nbsp; + Tax applicable</p>
+                            </div>
+
+                            <div class="know_more">
+                                <p>Know More</p>
+                                <svg fill="none" height="24" viewBox="0 0 20 20" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M7.5 15L12.5 10L7.5 5" stroke="#0266DA" stroke-linecap="round"
+                                        stroke-linejoin="round" stroke-width="1.5"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="view_all">
+            <p>View All Courses</p>
+        </div>
+        <div class="tex_image">
+            <img src="./images/tex.png" alt="image of an olympiad champion arka debnath from class 7">
+            <div class="circles">
+                <div class="c1"></div>
+                <div class="c2"></div>
+                <div class="c2"></div>
+                <div class="c2"></div>
+            </div>
+        </div>
+        <div class="proven">
+            <img src="./images/proven.png" alt="proven results of 2024">
+        </div>
+        <div class="more_trends">
+            <h2>What's Trending</h2>
+            <picture>
+                <img src="./images/trending_2.png" alt="what's trending">
+                <div class="circles">
+                    <div class="c1"></div>
+                    <div class="c2"></div>
+                    <div class="c2"></div>
+                    <div class="c2"></div>
+                </div>
+            </picture>
+        </div>
+    </div>
+    <div class="champs">
+        <div class="champs_2024">
+            <h2>Meet Our 2024 Champions</h2>
+            <picture>
+                <img src="https://asset.allen.in/ad01b64a-4dbf-478a-9cc5-ec7d7d03de2d/original.png"
+                    alt="allen's champions of 2024">
+                <div class="circles">
+                    <div class="c1"></div>
+                    <div class="c2"></div>
+                </div>
+            </picture>
+
+        </div>
+        <div class="vids">
+            <picture class="vids_left_text">
+                <img src="https://asset.allen.in/680dd762-6f2f-4216-8177-d15433891387/original.webp"
+                    alt="video icon just for show">
+                <div class="inspire">
+                    <h3>Success Stories</h3>
+                    <p>Students who inspire us!</p>
+                </div>
+            </picture>
+            <div class="faces">
+                <img class="vid_img" src="https://asset.allen.in/969ed827-339b-4cbb-b121-930036ae2b1b/original.png"
+                    alt="students review videos">
+                <img class="vid_img" src="https://asset.allen.in/339a719a-253c-4c7c-9748-5010566f0f7b/original.png"
+                    alt="students review videos">
+                <img class="vid_img" src="https://asset.allen.in/6fa4b8ee-9ff9-436d-8363-2a4e71e48b0a/original.png"
+                    alt="students review videos">
+                <img class="vid_img" src="https://asset.allen.in/82c83836-c996-42c8-ab0e-13c452b8a04e/original.png"
+                    alt="students review videos">
+                <img class="vid_img" src="https://asset.allen.in/be27ab88-fa2c-4d17-8574-a7639a404720/original.png"
+                    alt="students review videos">
+                <img class="vid_img" src="https://asset.allen.in/6fd7257f-7ad8-4a72-85da-e10dafecb7a0/original.png"
+                    alt="students review videos">
+            </div>
+        </div>
+    </div>
+    <div class="advantages">
+        <h2>ALLEN App Advantage</h2>
+        <div class="pros_img">
+            <div class="pros">
+                <div class="pro_list">
+                    <div class="pro_heading">
+                        <h3>400 Lakh+ Questions Practised</h3>
+                        <svg class="heading1_svg" fill="none" height="24" viewBox="0 0 20 20" width="24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.5"></path>
+                        </svg>
+                    </div>
+                    <p class="pro_desc">
+                        Boost your score with practice! Pick topics & difficulty level, and let AI target your weak
+                        areas
+                    </p>
+                </div>
+                <hr>
+                <div class="pro_list">
+                    <div class="pro_heading">
+                        <h3>10 Lakh+ hours of Learning Content consumed</h3>
+                        <svg class="other_pro_svg" fill="none" height="24" viewBox="0 0 20 20" width="24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.5"></path>
+                        </svg>
+                    </div>
+                </div>
+                <hr>
+                <div class="pro_list">
+                    <div class="pro_heading">
+                        <h3>10 Lakh+ Doubts Solved</h3>
+                        <svg class="other_pro_svg" fill="none" height="24" viewBox="0 0 20 20" width="24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="1.5"></path>
+                        </svg>
+                    </div>
+                </div>
+                <hr>
+            </div>
+            <div class="right_img">
+                <img src="https://res.cloudinary.com/dpzpn3dkw/image/upload/w_1200,f_avif,q_auto/v1731330769/vtga4hno9tvp668jm34i.svg?_upload_ref=ic_img_tool"
+                    alt="a picture just for show with the answer">
+            </div>
+        </div>
+        <div class="explore_">
+            Explore More
+        </div>
+    </div>
+    <div class="testimonials">
+        <div class="content">
+            <h2>Testimonials from our students</h2>
+            <div class="container">
+                <div class="t_boxes">
+                    <div class="t_box t1">
+                        <img class="quotes" src="https://allen.in/quotes.svg" alt="">
+                        <p>The LIVE classes were so engaging that it was super easy to always stay focused. The teachers
+                            were always there to resolve my doubts in no time! I felt empowered & confident!</p>
+
+                        <div class="student">
+                            <img src="https://asset.allen.in/67616ac5-2f24-4326-830b-985f913f42aa/sc/image_preview_extra_large/secondaryContent.png"
+                                alt="">
+                            <div class="info">
+                                <p class="st_name">Aritro Ray</p>
+                                <p class="st_path">AIR 50, JEE Adv. 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="t_box">
+                        <img class="quotes" src="https://allen.in/quotes.svg" alt="">
+                        <p>I got to stay home with my family & aced my JEE prep with ALLEN Online. My favourite feature
+                            was the Improvement Book, which helped track & fix all my mistakes.</p>
+
+                        <div class="student">
+                            <img src="https://asset.allen.in/ba842df0-1f38-4b87-9d95-fd57c6e811bc/sc/image_preview_extra_large/secondaryContent.png"
+                                alt="">
+                            <div class="info">
+                                <p class="st_name">Arka Banerjee</p>
+                                <p class="st_path">AIR 395, JEE Adv. 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="t_box">
+                        <img class="quotes" src="https://allen.in/quotes.svg" alt="">
+                        <p>I wanted to stay close to family & avoid travel. ALLEN Online's LIVE classes, NCERT-based
+                            study material & quick doubt-solving helped me crack NEET with AIR 74. Best decision ever!
+                        </p>
+
+                        <div class="student">
+                            <img src="https://asset.allen.in/8639259b-fa37-49a2-a602-bbe32b21022a/sc/image_preview_extra_large/secondaryContent.png"
+                                alt="">
+                            <div class="info">
+                                <p class="st_name">Tanmay Jagga</p>
+                                <p class="st_path">AIR 74, NEET-UG 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="t_box">
+                        <img class="quotes" src="https://allen.in/quotes.svg" alt="">
+                        <p>ALLEN's track record gave me confidence. The LIVE online classes, regular tests with analysis
+                            & strong doubt support helped me stay focused & improve steadily. It was the discipline I
+                            needed.</p>
+
+                        <div class="student">
+                            <img src="https://asset.allen.in/9229063a-6b0b-48a8-861b-b9a09501825d/sc/image_preview_extra_large/secondaryContent.png"
+                                alt="">
+                            <div class="info">
+                                <p class="st_name">Debarghya Bag</p>
+                                <p class="st_path">AIR 247, NEET-UG 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="callback">
+        <div class="support_img">
+            <img src="https://asset.allen.in/dccd40f4-6c9d-4d84-8dc5-287391ec51a2/original.webp" alt="">
+        </div>
+
+        <div class="contact_info">
+            <h3>Request a callback</h3>
+            <hr>
+            <div class="fill_info">
+                <div class="left_inputs">
+                    <div class="label_input">
+                        <label for="full_name">Student's full name</label>
+                        <input id="full_name" type="text">
+                    </div>
+                    <div class="label_input l2">
+                        <label for="class_">Class</label>
+                        <input id="class_" type="text">
+                    </div>
+                    <div class="label_input l3">
+                        <label for="prefer_">Preferred Courses</label>
+                        <input id="prefer_" type="text">
+                    </div>
+                </div>
+                <div class="right_inputs">
+                    <div class="label_input">
+                        <label for="Number">Mobile Number</label>
+                        <input id="Number" type="number">
+                    </div>
+                    <div class="label_input l2">
+                        <label for="Goals">Goals</label>
+                        <input id="Goals" type="text">
+                    </div>
+                    <div class="label_input l3">
+                        <label for="State">State</label>
+                        <input id="State" type="text">
+                    </div>
+                </div>
+            </div>
+            <div class="terms_c">
+                By continuing, you agree to our &nbsp; &nbsp; <span>Terms & Conditions</span>
+            </div>
+            <div class="submit_">
+                Submit
+            </div>
+        </div>
+    </div>
+    <div class="qr_apps">
+        <img src="https://asset.allen.in/170dfe4b-1bcf-4329-a882-79111517f9e0/original.webp" alt="">
+    </div>
+    <div class="footer">
+        <div class="f_parts">
+            <div class="f_links">
+                <div>
+                    <div class="f_heading">About</div>
+                    <p>About us</p>
+                    <p>Blog</p>
+                    <p>News</p>
+                    <p>MyExam EduBlogs</p>
+                    <p>Privacy policy</p>
+                    <p>Public notice</p>
+                    <p>Careers</p>
+                    <p>Dhoni Inspires NEET Aspirants</p>
+                    <p>Dhoni Inspires JEE Aspirants</p>
+                </div>
+                <div>
+                    <div class="f_heading">Help & Support</div>
+                    <p>Refund policy</p>
+                    <p>Transfer policy</p>
+                    <p>Terms & Conditions</p>
+                    <p>Contact us</p>
+                </div>
+                <div>
+                    <div class="f_heading">Popular goals</div>
+                    <p>NEET Coaching</p>
+                    <p>JEE Coaching</p>
+                    <p>6th to 10th</p>
+                </div>
+                <div>
+                    <div class="f_heading">Courses</div>
+                    <p>Online Courses</p>
+                    <p>Distance Learning</p>
+                    <p>Online Test Series</p>
+                    <p>International Olympiads Online Course</p>
+                    <p>NEET Test Series</p>
+                    <p>JEE Test Series</p>
+                    <p>JEE Main Test Series</p>
+                </div>
+                <div>
+                    <div class="f_heading">Centers</div>
+                    <p>Kota</p>
+                    <p>Bangalore</p>
+                    <p>Indore</p>
+                    <p>Delhi</p>
+                    <p>More centres</p>
+                </div>
+                <div>
+                    <div class="f_heading">Exam information</div>
+                    <p>JEE Main</p>
+                    <p>JEE Advanced</p>
+                    <p>NEET UG</p>
+                    <p>CBSE</p>
+                    <p>NCERT Solutions</p>
+                    <p style="margin: 4px 0 12px 0;">Olympiad</p>
+                    <p>NEET 2025 Results</p>
+                    <p>NEET 2025 Answer Key</p>
+                    <p>NEET College Predictor</p>
+                    <p>NEET 2025 Counselling</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="f_end">
+                <div class="f_left">
+                    <div class="icon_links">
+                        <svg fill="none" height="16" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M17 4H7C4 4 2 6 2 9V15C2 18 4 20 7 20H17C20 20 22 18 22 15V9C22 6 20 4 17 4ZM13.89 13.03L11.42 14.51C10.42 15.11 9.59998 14.65 9.59998 13.48V10.51C9.59998 9.34001 10.42 8.88001 11.42 9.48001L13.89 10.96C14.84 11.54 14.84 12.46 13.89 13.03Z"
+                                fill="currentColor"></path>
+                        </svg>
+
+                        <svg fill="none" height="16" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.18C2 19.83 4.17 22 7.81 22H16.18C19.82 22 21.99 19.83 21.99 16.19V7.81C22 4.17 19.83 2 16.19 2ZM12 15.88C9.86 15.88 8.12 14.14 8.12 12C8.12 9.86 9.86 8.12 12 8.12C14.14 8.12 15.88 9.86 15.88 12C15.88 14.14 14.14 15.88 12 15.88ZM17.92 6.88C17.87 7 17.8 7.11 17.71 7.21C17.61 7.3 17.5 7.37 17.38 7.42C17.26 7.47 17.13 7.5 17 7.5C16.73 7.5 16.48 7.4 16.29 7.21C16.2 7.11 16.13 7 16.08 6.88C16.03 6.76 16 6.63 16 6.5C16 6.37 16.03 6.24 16.08 6.12C16.13 5.99 16.2 5.89 16.29 5.79C16.52 5.56 16.87 5.45 17.19 5.52C17.26 5.53 17.32 5.55 17.38 5.58C17.44 5.6 17.5 5.63 17.56 5.67C17.61 5.7 17.66 5.75 17.71 5.79C17.8 5.89 17.87 5.99 17.92 6.12C17.97 6.24 18 6.37 18 6.5C18 6.63 17.97 6.76 17.92 6.88Z"
+                                fill="currentColor"></path>
+                        </svg>
+
+                        <svg fill="none" height="16" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M22 16.19C22 19.83 19.83 22 16.19 22H15C14.45 22 14 21.55 14 21V15.23C14 14.96 14.22 14.73 14.49 14.73L16.25 14.7C16.39 14.69 16.51 14.59 16.54 14.45L16.89 12.54C16.92 12.36 16.78 12.19 16.59 12.19L14.46 12.22C14.18 12.22 13.96 12 13.95 11.73L13.91 9.28C13.91 9.12 14.04 8.98001 14.21 8.98001L16.61 8.94C16.78 8.94 16.91 8.81001 16.91 8.64001L16.87 6.23999C16.87 6.06999 16.74 5.94 16.57 5.94L13.87 5.98001C12.21 6.01001 10.89 7.37 10.92 9.03L10.97 11.78C10.98 12.06 10.76 12.28 10.48 12.29L9.28 12.31C9.11 12.31 8.98001 12.44 8.98001 12.61L9.01001 14.51C9.01001 14.68 9.14 14.81 9.31 14.81L10.51 14.79C10.79 14.79 11.01 15.01 11.02 15.28L11.11 20.98C11.12 21.54 10.67 22 10.11 22H7.81C4.17 22 2 19.83 2 16.18V7.81C2 4.17 4.17 2 7.81 2H16.19C19.83 2 22 4.17 22 7.81V16.19V16.19Z"
+                                fill="currentColor"></path>
+                        </svg>
+
+                        <svg fill="none" height="16" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.9028 10.4688L21.3482 2H19.5837L13.1191 9.35313L7.95554 2H2L9.80819 13.1194L2 22H3.7645L10.5916 14.2348L16.0445 22H22L13.9028 10.4688ZM11.4861 13.2172L10.6949 12.11L4.4002 3.29969H7.11034L12.19 10.41L12.9811 11.5172L19.5845 20.7594H16.8746L11.4861 13.2172Z"
+                                fill="currentColor"></path>
+                        </svg>
+
+                        <svg fill="none" height="16" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M1 2.838C1 2.35053 1.19365 1.88303 1.53834 1.53834C1.88303 1.19365 2.35053 1 2.838 1H21.16C21.4016 0.999608 21.6409 1.04687 21.8641 1.13907C22.0874 1.23127 22.2903 1.36661 22.4613 1.53734C22.6322 1.70807 22.7677 1.91083 22.8602 2.13401C22.9526 2.3572 23.0001 2.59643 23 2.838V21.16C23.0003 21.4016 22.9529 21.6409 22.8606 21.8642C22.7683 22.0875 22.6328 22.2904 22.462 22.4613C22.2912 22.6322 22.0884 22.7678 21.8651 22.8602C21.6419 22.9526 21.4026 23.0001 21.161 23H2.838C2.59655 23 2.35746 22.9524 2.1344 22.86C1.91134 22.7676 1.70867 22.6321 1.53798 22.4613C1.3673 22.2905 1.23193 22.0878 1.13962 21.8647C1.04731 21.6416 0.999869 21.4025 1 21.161V2.838ZM9.708 9.388H12.687V10.884C13.117 10.024 14.217 9.25 15.87 9.25C19.039 9.25 19.79 10.963 19.79 14.106V19.928H16.583V14.822C16.583 13.032 16.153 12.022 15.061 12.022C13.546 12.022 12.916 13.111 12.916 14.822V19.928H9.708V9.388ZM4.208 19.791H7.416V9.25H4.208V19.791ZM7.875 5.812C7.88105 6.08668 7.83217 6.35979 7.73124 6.61532C7.63031 6.87085 7.47935 7.10364 7.28723 7.30004C7.09511 7.49643 6.8657 7.65248 6.61246 7.75901C6.35921 7.86554 6.08724 7.92042 5.8125 7.92042C5.53776 7.92042 5.26579 7.86554 5.01255 7.75901C4.7593 7.65248 4.52989 7.49643 4.33777 7.30004C4.14565 7.10364 3.99469 6.87085 3.89376 6.61532C3.79283 6.35979 3.74395 6.08668 3.75 5.812C3.76187 5.27286 3.98439 4.75979 4.36989 4.38269C4.75539 4.00558 5.27322 3.79442 5.8125 3.79442C6.35178 3.79442 6.86962 4.00558 7.25512 4.38269C7.64062 4.75979 7.86313 5.27286 7.875 5.812Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div class="copyright">
+                        ALLEN Career Institute Pvt. Ltd. © All Rights Reserved.
+                    </div>
+                </div>
+                <div class="f_right">
+                    <img src="https://res.cloudinary.com/dpzpn3dkw/image/upload/w_120,f_avif,q_auto/v1738753226/riir9wdiqn81z2vaadny.webp?_upload_ref=ic_img_tool&__ar__=1.00"
+                        alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
